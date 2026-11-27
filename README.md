@@ -1,10 +1,10 @@
 # Paulo Sardinha
 
-I'm a software engineer focused on backend systems, distributed architectures, data platforms and AI systems, with professional experience primarily in the location-services domain.
+I'm a software engineer focused on backend systems, distributed architectures, data platforms and AI systems, with professional experience primarily in the location-based services domain.
 
-While much of my professional work is private, I use my public projects to explore **production-oriented engineering problems**: how distributed systems behave, how data moves through them, how AI systems can be observed and evaluated, and how these systems can be operated reliably.
+My engineering interests lie at the intersection of reliable backend systems, distributed data processing and AI-driven applications. While much of my professional work is private, I use my public projects to explore **production-oriented engineering problems**: how distributed systems behave, how data moves through them, how AI systems can be observed and evaluated, and how these systems can be operated reliably.
 
-My projects span **event-driven architectures, real-time data engineering, data science, MLOps, AI and agentic systems, observability and cloud-native engineering**, using technologies such as **Java, Python, Apache Kafka, Apache Spark, Kafka Streams, AWS SageMaker, LangChain, LangGraph, MCP, Docker and Kubernetes, SQL DB, Mongo DB, Neo4J**.
+My projects span **event-driven architectures, real-time data engineering, data science, MLOps, AI and agentic systems, observability and cloud-native engineering**, using technologies such as **Java, Python, Apache Kafka, Apache Spark, Kafka Streams, AWS SageMaker, LangChain, LangGraph, MCP, Docker and Kubernetes, SQL DB, MongoDB, Neo4j**.
 
 ## Selected projects
 
@@ -15,7 +15,7 @@ My projects span **event-driven architectures, real-time data engineering, data 
 - [AI-Interview-Lab](https://github.com/psardinha/AI-Interview-Lab) - An explainable AI assessment platform for technical interviews, with rubric-based evaluation, deterministic scoring and evaluator benchmarking.
 - [text-to-sql-qwen-lora](https://github.com/psardinha/text-to-sql-qwen-lora) - A parameter-efficient LLM fine-tuning project adapting Qwen2.5-1.5B-Instruct for schema-aware Text-to-SQL generation using LoRA, Hugging Face PEFT and AWS SageMaker, with an end-to-end training, inference and evaluation workflow.
 - [llm-as-judge](https://github.com/psardinha/llm-as-judge) - An LLM evaluation and observability pipeline using Arize Phoenix, Ollama and OpenTelemetry, featuring dataset-based experiments, LLM-as-a-Judge and continuous evaluation of LLM outputs in near real time.
-- [knowledge-graph-rag](https://github.com/psardinha/knowledge-graph-rag) - An end-to-end GraphRAG pipeline that transforms unstructured text into knowledge graphs using LLM-based entity and relationship extraction, Neo4j and entity resolution. Combines vector search, graph traversal and community-based Map-Reduce retrieval to generate grounded answers, using local LLM inference with Ollama.
+- [knowledge-graph-rag](https://github.com/psardinha/knowledge-graph-rag) - An end-to-end GraphRAG pipeline transforming unstructured text into knowledge graphs through LLM-based entity and relationship extraction, entity resolution and Neo4j. Combines vector search, graph traversal and community-based Map-Reduce retrieval to generate grounded answers using local LLM inference with Ollama.
 
 ### Distributed Systems & Data Engineering
 
@@ -30,7 +30,7 @@ My projects span **event-driven architectures, real-time data engineering, data 
 
 ### Cloud-Native & Observability
 
-- [full-stack-observability](https://github.com/psardinha/full-stack-observability) - A real-time industrial IoT analytics pipeline using Amazon Managed Service for Apache Flink, Amazon Kinesis Data Streams and Amazon S3 Parquet, featuring streaming deduplication, anomaly detection, device KPI aggregation, data quality monitoring and Terraform-managed infrastructure.
+- [full-stack-observability](https://github.com/psardinha/full-stack-observability) - A full-stack observability application built with Angular and Quarkus, demonstrating distributed tracing, metrics and logs with OpenTelemetry and the Grafana observability stack, including W3C trace-context propagation and browser telemetry proxying.
 - [workload-aware-kubernetes-autoscaling](https://github.com/psardinha/customer-location-platform) - A Kubernetes-based, event-driven customer-location platform built with Java, Spring Boot, Kafka, MongoDB and Helm. Features a custom Kubernetes autoscaling controller that uses business-weighted processing delay, Prometheus metrics and Grafana observability to dynamically scale Kafka consumers.
 - [cloud-native-delivery-platform](https://github.com/psardinha/Cloud-native-delivery-platform) - A cloud-native CI/CD platform for building, securing and deploying applications to Kubernetes using GitHub Actions, Docker and Helm.
 
@@ -46,5 +46,5 @@ If you'd like to discuss software engineering, distributed systems, Kafka, data 
 
 ✉ Email: pasardinha@sapo.pt
 
-🔗 LinkedIn: https://www.linkedin.com/in/paulo-sardinha-5a85502b/
+🔗 LinkedIn: [linkedin.com/in/paulo-sardinha](https://www.linkedin.com/in/paulo-sardinha-5a85502b/)
 
