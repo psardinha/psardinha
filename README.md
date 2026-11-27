@@ -4,7 +4,7 @@ I'm a software engineer focused on backend systems, distributed architectures, d
 
 While much of my professional work is private, I use my public projects to explore **production-oriented engineering problems**: how distributed systems behave, how data moves through them, how AI systems can be observed and evaluated, and how these systems can be operated reliably.
 
-My projects span **event-driven architectures, real-time data engineering, data science, MLOps, AI and agentic systems, observability and cloud-native engineering**, using technologies such as **Java, Python, Apache Kafka, Apache Spark, Kafka Streams, AWS SageMaker, LangChain, LangGraph, MCP, Docker and Kubernetes, SQL DB, Mongo DB**.
+My projects span **event-driven architectures, real-time data engineering, data science, MLOps, AI and agentic systems, observability and cloud-native engineering**, using technologies such as **Java, Python, Apache Kafka, Apache Spark, Kafka Streams, AWS SageMaker, LangChain, LangGraph, MCP, Docker and Kubernetes, SQL DB, Mongo DB, Neo4J**.
 
 ## Selected projects
 
@@ -15,6 +15,7 @@ My projects span **event-driven architectures, real-time data engineering, data 
 - [AI-Interview-Lab](https://github.com/psardinha/AI-Interview-Lab) - An explainable AI assessment platform for technical interviews, with rubric-based evaluation, deterministic scoring and evaluator benchmarking.
 - [text-to-sql-qwen-lora](https://github.com/psardinha/text-to-sql-qwen-lora) - A parameter-efficient LLM fine-tuning project adapting Qwen2.5-1.5B-Instruct for schema-aware Text-to-SQL generation using LoRA, Hugging Face PEFT and AWS SageMaker, with an end-to-end training, inference and evaluation workflow.
 - [llm-as-judge](https://github.com/psardinha/llm-as-judge) - An LLM evaluation and observability pipeline using Arize Phoenix, Ollama and OpenTelemetry, featuring dataset-based experiments, LLM-as-a-Judge and continuous evaluation of LLM outputs in near real time.
+  [knowledge-graph-rag](https://github.com/psardinha/knowledge-graph-rag) - An end-to-end GraphRAG pipeline that transforms unstructured text into knowledge graphs using LLM-based entity and relationship extraction, Neo4j and entity resolution. Combines vector search, graph traversal and community-based Map-Reduce retrieval to generate grounded answers, using local LLM inference with Ollama.
 
 ### Distributed Systems & Data Engineering
 
