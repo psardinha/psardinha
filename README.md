@@ -48,4 +48,3 @@ If you'd like to discuss software engineering, distributed systems, Kafka, data 
 ✉ Email: pasardinha@sapo.pt
 
 🔗 LinkedIn: [linkedin.com/in/paulo-sardinha](https://www.linkedin.com/in/paulo-sardinha-5a85502b/)
-
